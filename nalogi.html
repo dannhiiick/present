@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f1eee5" />
+    <meta name="description" content="Интерактивная презентация о налоговых режимах, планировании и учёте обязательств стартапа." />
+    <title>Налоги стартапа — практическая карта</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="progress-track" aria-hidden="true"><div class="progress-track__fill" id="progress-fill"></div></div>
+    <header class="topbar">
+      <a class="wordmark" href="#slide-0" aria-label="Налоги стартапа, к началу">
+        <span class="wordmark__symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>СТАРТАП<span class="wordmark__slash">/</span>НАЛОГИ</span>
+      </a>
+      <span class="topbar__edition">ПРАКТИЧЕСКАЯ КАРТА · 2026</span>
+      <span class="topbar__counter" id="slide-counter">01 <i>/</i> 05</span>
+    </header>
+    <main>
+      <div class="scene-wash" aria-hidden="true"></div>
+      <canvas id="scene-canvas" aria-label="Интерактивная трёхмерная сцена о налогах стартапа"></canvas>
+      <div class="scene-hud" aria-hidden="true"><span id="scene-label">ТЕМА 08 · НАЛОГООБЛОЖЕНИЕ</span><span>3D / LIVE</span></div>
+      <div class="scene-caption"><span class="scene-caption__pin"></span><span id="scene-caption">Деньги под контролем — рост без сюрпризов</span></div>
+      <button class="scene-reset" id="scene-reset" type="button" aria-label="Сбросить угол обзора" title="Сбросить угол обзора">⟲</button>
+      <div class="scene-loading" id="scene-loading"><span></span>СБОРКА СЦЕНЫ</div>
+      <div class="slides" id="slides"></div>
+    </main>
+    <nav class="slide-rail" id="slide-rail" aria-label="Перейти к разделу"></nav>
+    <div class="deck-controls" aria-label="Управление презентацией">
+      <button type="button" id="previous-slide" aria-label="Предыдущий раздел" title="Предыдущий раздел">↑</button>
+      <button type="button" id="next-slide" aria-label="Следующий раздел" title="Следующий раздел">↓</button>
+    </div>
+    <script type="module" src="/src/tax.js"></script>
+  </body>
+</html>
